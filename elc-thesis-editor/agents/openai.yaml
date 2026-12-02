@@ -1,0 +1,4 @@
+interface:
+  display_name: "ELC 英文论文修改"
+  short_description: "根据港理工 ELC 讲义修改论文结构、段落衔接、学术搭配与句式"
+  default_prompt: "请用 $elc-thesis-editor 修改下面这段论文，保留数据、术语和引用，并用中文解释最值得学的英文表达。"
